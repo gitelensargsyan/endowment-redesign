@@ -305,6 +305,15 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 #notes{left:16px;right:16px;max-width:none}
 }
 
+/* Stakco: placeholders until the clip and the quote arrive */
+.ph-v{position:absolute;inset:3cqw 3cqw 3cqw 9cqw;border:2px dashed #4A3A5C;border-radius:.6cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6cqw;color:var(--mute);background:#1a1122;text-align:center}
+.ph-v span{font-size:max(2cqw,14px);color:var(--ink)}.ph-v small{font-size:max(1.3cqw,11px)}
+.ph-q{font-style:italic;opacity:.75}
+/* last slide: what the endowment lets us do more of */
+.pj-more{position:absolute;left:0;right:0;bottom:100%;margin:0 0 1.4cqw;font-size:max(1.45cqw,11px);line-height:1.4;color:var(--ink)}
+.pj-more b{color:var(--lilac);font-weight:700}
+@media(orientation:portrait){.stk .bg{flex:1 1 0;min-height:200px}.ph-v{inset:56px 20px 40px}.ask .pj-more{position:static;margin:0 0 10px;font-size:min(3.4cqw,14px)}}
+@media(orientation:portrait) and (max-height:700px){.ask .pj-more{display:none}}
 /* PROGRESS: one segment per slide, like stories. Fills as you go, always matches the counter. */
 .prog{position:fixed;left:16px;right:16px;top:10px;display:flex;gap:4px;z-index:5;pointer-events:none}
 .prog i{flex:1;height:3px;border-radius:2px;background:rgba(244,240,248,.25);overflow:hidden;position:relative}
@@ -379,17 +388,15 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="t" style="top:36cqw;width:33cqw;font-size:3.2cqw;color:var(--lilac);--pf:6.6cqw">What will you leave behind?</p>
 </div>
 </div></section>
-
-<section class="wrap"><div class="s" data-step="0">
-<div class="bg" style="--op:44% 50%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/impact_poster.jpg" aria-label="Moments of joy: a deaf student in the Haptic Chair, a blind woman exploring with AiSee, deaf students drumming with MuSS-Bits"><source src="media/impact.mp4" type="video/mp4"></video></div>
-<div class="scrim" style="background:linear-gradient(0deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.8) 34%,rgba(18,11,24,0) 62%)"></div>
+<section class="wrap"><div class="s" data-step="10">
+<div class="bg" style="--op:44% 50%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/teresa_poster.jpg" aria-label="A blind woman asks AiSee what is in front of her at a museum"><source src="media/teresa.mp4" type="video/mp4"></video></div>
+<div class="scrim" style="background:linear-gradient(270deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.8) 38%,rgba(18,11,24,.1) 62%,rgba(18,11,24,0) 100%)"></div>
 <div class="tx">
-<p class="t" style="top:auto;bottom:13.5cqw;font-size:6.4cqw;white-space:nowrap;--pf:10cqw">What happens when you give?</p>
-<p class="b" style="top:auto;bottom:8.8cqw;width:70cqw;font-size:2.2cqw;color:var(--ink);--pb:5.2cqw">15 years. 100+ innovations. Thousands of lives.</p>
+<p class="k" style="left:auto;right:6cqw;text-align:right">What happens when you give?</p>
+<p class="t" style="left:auto;right:6cqw;width:48cqw;font-size:5cqw;text-align:right;--pf:8.6cqw">She explores the museum on her own.</p>
+<p class="t" style="left:auto;right:6cqw;top:25cqw;width:44cqw;font-size:3.6cqw;color:var(--lilac);text-align:right;--pf:6.8cqw">An earlier gift helped get AiSee here.</p>
 </div>
 </div></section>
-
-
 <section class="wrap"><div class="s" data-step="1">
 <div class="bg" style="left:46%;--mh:110cqw;--op:60% 50%"><video class="vbg" muted playsinline preload="metadata" poster="media/gratitude3_poster.jpg" aria-label="Suranga speaking at a talk in front of a slide that reads Show Gratitude"><source src="media/gratitude4.mp4" type="video/mp4"></video></div>
 <div class="scrim" style="background:linear-gradient(90deg,#120B18 0%,#120B18 46%,rgba(18,11,24,0) 50%)"></div>
@@ -399,7 +406,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="t" style="top:30cqw;width:40cqw;font-size:3.8cqw;color:var(--lilac);--pf:6.8cqw">He founded<br>Augmented Human Lab.</p>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s qt" data-step="-1">
 <div class="bg" style="left:58%;--mh:105cqw;--op:50% 100%;background:radial-gradient(70% 80% at 50% 75%,#2a1d36,#120B18 75%)"><img src="img/suranga-full.png" alt="Suranga Nanayakkara, founder of the Augmented Human Lab"></div>
 <img class="book" src="img/book.png" alt="Cover of Suranga's book, Intimidated? The lecture I never gave">
@@ -410,7 +416,14 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="t" style="top:36cqw;width:44cqw;font-size:2.8cqw;color:var(--lilac);--pf:6.2cqw">Your gift keeps it going.</p>
 </div>
 </div></section>
-
+<section class="wrap"><div class="s" data-step="0">
+<div class="bg" style="--op:44% 50%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/impact_poster.jpg" aria-label="Moments of joy: a deaf student in the Haptic Chair, a blind woman exploring with AiSee, deaf students drumming with MuSS-Bits"><source src="media/impact.mp4" type="video/mp4"></video></div>
+<div class="scrim" style="background:linear-gradient(0deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.8) 34%,rgba(18,11,24,0) 62%)"></div>
+<div class="tx">
+<p class="t" style="top:auto;bottom:13.5cqw;font-size:6.4cqw;white-space:nowrap;--pf:10cqw">Gift after gift.</p>
+<p class="b" style="top:auto;bottom:8.8cqw;width:70cqw;font-size:2.2cqw;color:var(--ink);--pb:5.2cqw">15 years. 100+ innovations. Thousands of lives.</p>
+</div>
+</div></section>
 <section class="wrap"><div class="s" data-step="2">
 <div class="bg"><video class="vbg" muted loop playsinline preload="metadata" poster="media/seeing_poster.jpg" aria-label="A blind man tests the AiSee ring in a supermarket with Suranga beside him"><source src="media/seeing.mp4" type="video/mp4"></video></div>
 <div class="scrim" style="background:linear-gradient(0deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.75) 26%,rgba(18,11,24,0) 52%)"></div>
@@ -419,7 +432,16 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="t" style="top:auto;bottom:7.6cqw;font-size:4.6cqw;white-space:nowrap">We design with them, for them.</p>
 </div>
 </div></section>
-
+<section class="wrap"><div class="s stk" data-step="-1">
+<div class="bg" style="left:44%"><div class="ph-v" role="img" aria-label="Placeholder for a clip of students using Stakco in the AWWA sensory room"><span>Clip to come</span><small>Stakco in use, AWWA sensory room</small></div></div>
+<div class="scrim" style="background:linear-gradient(90deg,#120B18 0%,#120B18 44%,rgba(18,11,24,0) 56%)"></div>
+<div class="tx">
+<p class="k">Stakco · AWWA School @ Bedok</p>
+<p class="t" style="width:38cqw;font-size:3.9cqw;--pf:7.4cqw">Shaped by the school's therapists.</p>
+<p class="b" style="top:24cqw;width:36cqw">A puzzle on the sensory room wall. Students turn the rings; teachers choose the puzzle for the student and the activity.</p>
+<p class="t ph-q" style="top:38cqw;width:36cqw;font-size:2.6cqw;color:var(--lilac);--pf:5.6cqw">“Therapist's one-liner to come.”</p>
+</div>
+</div></section>
 <section class="wrap"><div class="s" data-step="3">
 <div class="bg" style="--op:80% 50%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/haptic_poster.jpg" aria-label="Deaf students at Dr. Reijntjes School feeling music in the Haptic Chair"><source src="media/haptic.mp4" type="video/mp4"></video></div>
 <div class="scrim" style="background:linear-gradient(90deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.86) 30%,rgba(18,11,24,.2) 56%,rgba(18,11,24,0) 100%)"></div>
@@ -430,7 +452,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="b" style="top:36.5cqw;width:30cqw;font-size:2.4cqw;color:var(--lilac);--pb:5.8cqw">Used daily for 15 years.</p>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s duo" data-step="4">
 <div class="half" style="left:0;--op:50% 38%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/dance_poster.jpg" aria-label="Deaf girls in costume dance on the SoundFloor at their school"><source src="media/dance.mp4" type="video/mp4"></video><p class="dip" style="left:6cqw">Deaf children dance to music they feel.<span>SoundFloor, Sri Lanka</span></p></div>
 <div class="half" style="right:0;--op:50% 42%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/swim_poster.jpg" aria-label="The SwimSight start light turns amber, then green, and deaf swimmers dive in"><source src="media/swim.mp4" type="video/mp4"></video><p class="dip" style="left:5.75cqw">Deaf swimmers start on a light they see.<span>SwimSight, Singapore</span></p></div>
@@ -439,7 +460,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="k">Then many lives</p>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s" data-step="-1">
 <div class="bg kb" style="--mh:115cqw;--op:47% 50%"><img src="img/hero.jpg" alt="People wearing the lab's devices, connected by streams of light"></div>
 <div class="scrim" style="background:linear-gradient(90deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.8) 36%,rgba(18,11,24,.1) 62%,rgba(18,11,24,0) 100%)"></div>
@@ -449,7 +469,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="b" style="top:32cqw;width:36cqw">Marama Bowler, deaf since 19, feeling music again</p>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s" data-step="-1">
 <div class="bg"><video class="vbg" muted loop playsinline preload="metadata" poster="media/kiwrious_poster.jpg" aria-label="Children at Panmure Bridge School exploring data with sensors"><source src="media/kiwrious.mp4" type="video/mp4"></video><div class="hex" style="right:5cqw;bottom:8cqw;width:16cqw"><img src="img/kiwrious-hi.jpg" alt="Kiwrious sensors plugged into a phone"></div></div>
 <div class="scrim" style="background:linear-gradient(90deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.84) 40%,rgba(18,11,24,.25) 66%,rgba(18,11,24,0) 100%)"></div>
@@ -459,7 +478,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <div class="nums" style="top:27cqw"><div><b>4,200</b><span>sensors</span></div><div><b>40</b><span>schools</span></div><div><b>1,575+</b><span>student inquiries</span></div></div>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s" data-step="-1">
 <div class="bg" style="left:44%;--op:52% 50%"><img src="img/itiles.jpg" alt="A child playing a memory game on iTILES floor tiles" style="object-position:55% 50%"></div>
 <div class="scrim" style="background:linear-gradient(90deg,#120B18 0%,#120B18 44%,rgba(18,11,24,0) 56%)"></div>
@@ -469,7 +487,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="b" style="top:38cqw;width:34cqw">A therapist, special education school, Singapore</p>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s" data-step="-1">
 <div class="faces" id="faces" aria-hidden="true"></div>
 <div class="scrim" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,11,24,.96) 0%,rgba(18,11,24,.82) 42%,rgba(18,11,24,.3) 100%)"></div>
@@ -479,17 +496,6 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="t" style="top:28cqw;width:46cqw;font-size:3.2cqw;color:var(--lilac);--pf:6.4cqw">26 PhDs. <span class="keep">100+ researchers</span> in 15 years.</p>
 </div>
 </div></section>
-
-<section class="wrap"><div class="s" data-step="10">
-<div class="bg" style="--op:44% 50%"><video class="vbg" muted loop playsinline preload="metadata" poster="media/teresa_poster.jpg" aria-label="A blind woman asks AiSee what is in front of her at a museum"><source src="media/teresa.mp4" type="video/mp4"></video></div>
-<div class="scrim" style="background:linear-gradient(270deg,rgba(18,11,24,.95) 0%,rgba(18,11,24,.8) 38%,rgba(18,11,24,.1) 62%,rgba(18,11,24,0) 100%)"></div>
-<div class="tx">
-<p class="k" style="left:auto;right:6cqw;text-align:right">It has happened before</p>
-<p class="t" style="left:auto;right:6cqw;width:40cqw;font-size:5cqw;text-align:right">One donor's gift backed AiSee.</p>
-<p class="t" style="left:auto;right:6cqw;top:24cqw;width:44cqw;font-size:3.6cqw;color:var(--lilac);text-align:right;--pf:6.8cqw">Two years later, a blind user explores on her own.</p>
-</div>
-</div></section>
-
 <section class="wrap" hidden><div class="s" data-step="-1">
 <div class="bg kb" style="left:46%;--mh:100cqw;--op:50% 30%"><img src="img/thumbs.jpg" alt="A girl in the Haptic Chair smiles and gives two thumbs up" style="object-position:50% 30%"></div>
 <div class="scrim" style="background:linear-gradient(90deg,#120B18 0%,#120B18 46%,rgba(18,11,24,0) 55%)"></div>
@@ -509,9 +515,9 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 <p class="b" style="top:51.2cqw;width:44cqw;font-size:max(1.8cqw,12px);color:var(--ink);--pb:5.2cqw"><a class="mail" href="mailto:suranga@ahlab.org">suranga@ahlab.org</a></p>
 </div>
 </div></section>
-
 <section class="wrap"><div class="s ask" data-step="-1">
 <div class="proj">
+<p class="pj-more">More of what made <b>AiSee</b> and <b>Stakco</b> work: building with people, testing in real settings, and staying until it fits everyday life.</p>
 <p class="pj-h" aria-live="polite"><b id="pj-a">S$100,000</b> a year could fund</p>
 <div class="pj-cards">
 <figure class="pj"><div class="pj-ph"><img src="img/thumbs.jpg" alt="A girl in the Haptic Chair smiles and gives two thumbs up" style="object-position:55% 30%"><figcaption><b>Deaf</b><span class="pj-p"></span></figcaption></div><ul class="pj-r" aria-label="Deaf project team"><li><i></i><span class="lg">Research engineer</span><span class="sh">Engineer</span></li><li><i></i><span class="lg">PhD student</span><span class="sh">PhD student</span></li><li><i></i><span class="lg">Research fellow</span><span class="sh">Fellow</span></li></ul></figure>
@@ -535,19 +541,20 @@ nav.ctl{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
 </main>
 <aside id="notes" aria-label="Sources"><h2>Sources</h2>
 <p>Slide 1: vision board photos from Unsplash (free licence): Snowscat (Patagonia), Kristel Hayes (sailing), Tony Pham (cyclists), James Pere (Kyoto), Pang Yuhao (graduation).</p>
-<p>Slide 2: moments from the lab's Haptic Chair film (2011), SG Enable's AiSee film (Claire Teo) and the MuSS-Bits award film (Sri Lanka).</p>
+<p>Slide 2: AiSee gift from B.P. De Silva Holdings, NUS News, 5 February 2024. Video: SG Enable's AiSee film.</p>
 <p>Slide 3: Metro NZ, 2018; SIGMM Records, 2017; "About Suranga", en.intimidated.info. Video: Suranga's talk in Melbourne.</p>
 <p>Slide 4: quote (shortened) from Suranga Nanayakkara, <i>Intimidated? The lecture I never gave</i> (with Hanjun Wu). Portrait and cover: the lab.</p>
-<p>Slide 5: video from CNA's coverage of AiSee.</p>
-<p>Slide 6: quote from the Haptic Chair study, ACM CHI 2009. Video and daily use for 15 years: the lab's Haptic Chair film at Dr. Reijntjes School for the Deaf.</p>
-<p>Slide 7: SoundFloor at Dr. Reijntjes School for the Deaf, Sri Lanka (ahlab.org). SwimSight at the 2nd National Deaf Games, Singapore, 2016 (ahlab.org; Straits Times, 2017).</p>
-<p>Slide 8: Marama Bowler on MuSS-Bits, University of Auckland, 28 August 2019.</p>
-<p>Slide 9: Kiwrious brochure (4,200 sensors, 40 schools, 1,575+ inquiries). Classroom video: Panmure Bridge School, Auckland.</p>
-<p>Slide 10: iTILES user study report, Augmented Human Lab, NUS, December 2024 (therapist interview).</p>
-<p>Slide 11: 26 PhDs and 100+ researchers trained, lab records.</p>
-<p>Slide 12: AiSee gift from B.P. De Silva Holdings, NUS News, 5 February 2024. Video: SG Enable's AiSee film.</p>
-<p hidden>Slide 13: still from the lab's Haptic Chair and SoundFloor film. Figures are illustrative: assumes 4% of the endowment funds research each year, so endowment needed = yearly cost ÷ 4%. Approximate annual costs: research engineer S$90K, PhD student S$100K, research fellow S$130K.</p>
-<p>Slide 13: project photos from the Haptic Chair film, the SG Enable AiSee film and iTILES. Each project team (research engineer ~S$90K, PhD student ~S$100K, research fellow ~S$130K) costs about S$320K a year, so an S$8M gift funds one team; the yearly amount fills roles in order (deaf, blind, autism). NUS invests the gift and guarantees 4% of it a year for the lab's research; the slider sets the gift from S$100K to S$25M (S$2.5M and S$100,000 a year to start).</p>
+<p>Slide 5: moments from the lab's Haptic Chair film (2011), SG Enable's AiSee film (Claire Teo) and the MuSS-Bits award film (Sri Lanka).</p>
+<p>Slide 6: video from CNA's coverage of AiSee.</p>
+<p>Slide 7: Stakco, AWWA School @ Bedok, Singapore. Clip and therapist quote to be added.</p>
+<p>Slide 8: quote from the Haptic Chair study, ACM CHI 2009. Video and daily use for 15 years: the lab's Haptic Chair film at Dr. Reijntjes School for the Deaf.</p>
+<p>Slide 9: SoundFloor at Dr. Reijntjes School for the Deaf, Sri Lanka (ahlab.org). SwimSight at the 2nd National Deaf Games, Singapore, 2016 (ahlab.org; Straits Times, 2017).</p>
+<p>Slide 10: Marama Bowler on MuSS-Bits, University of Auckland, 28 August 2019.</p>
+<p>Slide 11: Kiwrious brochure (4,200 sensors, 40 schools, 1,575+ inquiries). Classroom video: Panmure Bridge School, Auckland.</p>
+<p>Slide 12: iTILES user study report, Augmented Human Lab, NUS, December 2024 (therapist interview).</p>
+<p>Slide 13: 26 PhDs and 100+ researchers trained, lab records.</p>
+<p hidden>Slide 14 (old): still from the lab's Haptic Chair and SoundFloor film. Figures are illustrative: assumes 4% of the endowment funds research each year, so endowment needed = yearly cost ÷ 4%. Approximate annual costs: research engineer S$90K, PhD student S$100K, research fellow S$130K.</p>
+<p>Slide 14: project photos from the Haptic Chair film, the SG Enable AiSee film and iTILES. Each project team (research engineer ~S$90K, PhD student ~S$100K, research fellow ~S$130K) costs about S$320K a year, so an S$8M gift funds one team; the yearly amount fills roles in order (deaf, blind, autism). NUS invests the gift and guarantees 4% of it a year for the lab's research; the slider sets the gift from S$100K to S$25M (S$2.5M and S$100,000 a year to start).</p>
 <p>Photos: ahlab.org and the lab's own deck.</p></aside>
 <nav class="ctl" aria-label="Slide controls"><button id="src" aria-expanded="false" style="font-size:13px;padding:0 14px">Sources</button><span id="n" aria-live="polite"></span><button id="p" aria-label="Previous slide">‹</button><button id="x" aria-label="Next slide">›</button></nav>
 <script>
